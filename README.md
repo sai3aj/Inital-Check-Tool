@@ -21,11 +21,11 @@ OggyX is a Bash-based initial check scanning tool that uses httpx, openssl, and 
 
 Basic scan:
 
-./oggyx.sh list.txt
+```./oggyx.sh subdomains.txt```
 
 Verbose mode:
 
-./oggyx.sh list.txt -v
+```./oggyx.sh subdomains.txt -v```
 
 -v shows detailed TLS protocol, cipher, and vulnerability output in the terminal.
 
